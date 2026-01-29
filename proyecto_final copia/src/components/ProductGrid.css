@@ -1,0 +1,15 @@
+.product-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  
+  /* Vista GRID */
+  .product-grid.grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+  
+  /* Vista COLUMNAS */
+  .product-grid.column {
+    grid-template-columns: 1fr;
+  }
+  
